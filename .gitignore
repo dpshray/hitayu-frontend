@@ -46,3 +46,8 @@ next-env.d.ts
 *.zip
 node_modules/
 public/video1.mp4
+
+# Environment variables
+.env
+.env.*
+!.env.example
